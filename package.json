@@ -1,0 +1,36 @@
+{
+  "name": "linkedin-comments-scraper",
+  "version": "3.0.0",
+  "description": "Local, browser-assisted LinkedIn post engagers exporter",
+  "main": "src/index.js",
+  "bin": {
+    "linkedin-comments": "src/index.js",
+    "linkedin-comments-mcp": "src/mcp-server.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "setup": "node src/setup-session.js",
+    "mcp": "node src/mcp-server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "linkedin",
+    "scraper",
+    "comments",
+    "engagements"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "commander": "^13.1.0",
+    "playwright-core": "^1.62.1",
+    "zod": "^4.4.3"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/WajahatMubashir/Linkedin-Scraper.git"
+  }
+}

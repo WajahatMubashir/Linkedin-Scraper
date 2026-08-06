@@ -1,0 +1,13 @@
+node_modules/
+output/
+cookies.json
+.env
+.data/
+*.log
+
+# Local machine and editor state
+.DS_Store
+Thumbs.db
+.claude/
+.commandcode/
+plan.md
